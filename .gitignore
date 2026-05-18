@@ -1,0 +1,15 @@
+# Screen recordings — contain customer PII, kept locally only
+*.mov
+*.mp4
+*.mkv
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Output / scratch
+outputs/
+frames_*/
